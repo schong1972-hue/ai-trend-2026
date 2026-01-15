@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 트렌드 예측기</title>
+    <style>
+        /* CSS: 디자인 설정 */
+        body { font-family: 'Pretendard', sans-serif; display: flex; justify-content: center; padding: 20px; background-color: #f8f9fa; }
+        .container { width: 100%; max-width: 600px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h2 { color: #007bff; margin-top: 0; }
+        p { color: #333; line-height: 1.6; }
+        button { background-color: #1a73e8; color: white; border: none; padding: 12px 24px; font-size: 16px; border-radius: 6px; cursor: pointer; transition: 0.3s; width: 100%; margin: 20px 0; }
+        button:hover { background-color: #1557b0; }
+        #result-box { background-color: #f1f3f4; border: 1px solid #dee2e6; padding: 20px; border-radius: 8px; min-height: 60px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: bold; color: #444; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>AI 트렌드 예측기</h2>
+    <p>버튼을 누르면 2026년 생성형 AI가 가져올 예상치 못한 트렌드 하나를 무작위로 보여드립니다.</p>
+    
+    <button onclick="showTrend()">2026년 AI 트렌드 보기</button>
+    
+    <div id="result-box">여기에 트렌드가 표시됩니다.</div>
+</div>
+
+<script>
+    // JavaScript: 무작위 트렌드 로직
+    const trends = [
+        "🤖 AI 윤리 어드바이저가 기업의 필수 보직으로 자리 잡습니다.",
+        "📚 인문학적 질문 능력이 AI 활용 능력의 핵심 지표가 됩니다.",
+        "🏛️ 그리스 신화 등 고전 서사가 AI 생성 콘텐츠의 핵심 소스로 재부흥합니다.",
+        "🎓 초개인화된 AI 튜터가 공교육 현장의 보조 교사로 전면 도입됩니다.",
+        "💼 행정 문서의 90% 이상이 AI 초안을 기반으로 자동 생성됩니다.",
+        "🎨 텍스트가 아닌 '생각의 구조(Mind Map)'를 직접 이해하는 AI가 등장합니다.",
+        "🧘 AI 피로도를 관리해 주는 '디지털 디톡스 AI' 시장이 급성장합니다.",
+        "🏡 지역 사회(예: 창원시) 특화형 로컬 AI 서비스가 활성화됩니다."
+    ];
+
+    function showTrend() {
+        const randomIndex = Math.floor(Math.random() * trends.length);
+        const resultBox = document.getElementById('result-box');
+        resultBox.innerText = trends[randomIndex];
+    }
+</script>
+
+</body>
+</html>
